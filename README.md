@@ -7,6 +7,10 @@ reads the same data, so I can just ask her how things are going.
 
 This repository is a showcase. The code is private.
 
+![Veronica Cockpit: a written briefing, a live map of apps and the shared server, and per-minute charts for each app](screenshots/cockpit.png)
+
+<sub>Some details in the screenshot are blurred on purpose.</sub>
+
 ## What it watches
 
 - **My products:** [Asas](https://github.com/aamerdatascientist/asas-showcase) in both its test and
